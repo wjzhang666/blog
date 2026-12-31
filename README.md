@@ -1,4 +1,4 @@
-# 张五坚的博客
+# zhangwujian 的博客
 
 基于 [Fuwari](https://github.com/saicaca/fuwari)（Astro 主题）搭建的个人博客，部署目标为 Cloudflare Pages，域名 `zhangboi.dpdns.org`。
 
