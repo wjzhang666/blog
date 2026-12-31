@@ -108,6 +108,8 @@ const bannerOffset =
 		<meta name="twitter:description" content={description || pageTitle}>
 
 		<meta name="viewport" content="width=device-width" />
+		<!-- 私有站点：不进入任何搜索引擎索引 -->
+		<meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
 		<meta name="generator" content={Astro.generator} />
 		{favicons.map(favicon => (
 			<link rel="icon"
